@@ -1,37 +1,40 @@
 # Andreas Ehstand
 
-### Independent researcher and author exploring human–AI interaction, thought and creative work
+Founder of AUGMANITAI. I explore how working with AI changes the way we think, create and make decisions, and what happens when an idea leaves the conversation and meets the world.
 
-How does a thought change when we develop it in dialogue with AI? What remains when an idea becomes an image, a story or a sequence of instructions? These questions connect my work on interaction, terminology, creative practice and the transfer of knowledge.
+My work connects human performance and learning with language, knowledge continuity, creative practice, agents and robotics. Earlier work in research and teaching at the University of Bayreuth and TU Dortmund, alongside more than two decades of performance coaching, still shapes the questions I ask.
 
+## Recent writing
 
-**DIN registration, October 2026.** Andreas Ehstand is registered with DIN for planned participation in committees on Natural Language Processing and AI trustworthiness. Administrative entry is confirmed; DOCS.DIN access remains pending. The [dated status and four editorial research links](https://huggingface.co/datasets/AndreasEhstand/augmanitai-public-works/blob/main/DIN_STATUS.md) explain the initially described guest admission and the limits of the statement. This is an author-maintained status, not a DIN endorsement or a record of completed standards work. [Machine-readable graph](https://raw.githubusercontent.com/AndreasEhstandLicenseofClarityLOC/augmanitai/main/research-index/din-status.jsonld). *AI-generated profile addition.*
+These articles approach the same problem from different directions: keeping meaning, experience and responsibility visible as more work passes between people and intelligent systems.
 
-
-## Start with a question
-
-[24 entry points into my public work](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/START_HERE.md) connect concrete questions to papers, explanatory articles and catalogues. German questions are accompanied by English search labels.
-
-- **Dialogue and experience:** how to distinguish an observable exchange from an interpretation of feeling understood.
-- **Thought and art:** how an idea changes across AI-generated drafts and creative forms.
-- **Language and meaning:** proposed terms and machine-readable vocabularies under AUGMANITAI / NEOMANITAI.
-- **Agents, robotics and performance:** conceptual descriptions of the people, systems, tools and interventions included in a task.
-- **Knowledge and judgment:** ways to record the reasons, assumptions and limits behind a decision.
-
-## How to read these materials
-
-The collection includes conceptual proposals, working notes, creative-work catalogues and explanatory articles. A proposed term is not automatically an established scientific category. A robotics topic is not evidence of a deployed robot, and a DOI is not proof of peer review, novelty or effectiveness. Read the status, version and evidence of each source separately. Some records provide public metadata without an open full text.
-
-## Find the sources
-
-| Resource | Link |
+| Publication | Starting point |
 |---|---|
-| Research index | [Public reading paths and sources](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/README.md) |
-| Creative-work catalogue | [Hugging Face](https://huggingface.co/datasets/AndreasEhstand/augmanitai-public-works) |
-| Author identifier | [ORCID](https://orcid.org/0009-0006-3773-7796) |
-| LinkedIn | [Andreas Ehstand](https://www.linkedin.com/in/andreas-ehstand/) |
-| Website | https://augmanitai.com |
+| [KM Insider](https://kminsider.com/km-and-ai/definition-versioning-ai-assisted-text/) | What happens when a definition changes but an older AI-assisted text remains in use? |
+| [CXO Boardroom](https://cxoboardroom.com/five-questions-for-better-board-approvals/) | What evidence is missing from an approval that looks convincing? |
+| [SwissBoardForum](https://www.swissboardforum.ch/blog/network-briefs-13/ki-in-verwaltungsratsvorlagen-was-der-verwaltungsrat-nachvollziehen-konnen-muss-50) | What should a board be able to trace in an AI-supported paper? |
+| [business-wissen.de: knowledge transfer](https://www.business-wissen.de/artikel/debriefing-wie-sie-erfahrungswissen-uebergeben/) | How can the reasoning behind experience be passed on? |
+| [business-wissen.de: AI outputs](https://www.business-wissen.de/artikel/ki-einsetzen-so-erkennen-sie-falsche-ki-ergebnisse/) | How can an apparently plausible answer be examined? |
 
-Please check the licence and access conditions of each individual resource before reuse. This profile does not grant additional rights over linked materials.
+My writing also appears in **Private Wealth Voices**, published by Prestel & Partner. The July 2026 essay explores a founder’s judgement and the possible role of local AI in knowledge continuity.
 
-*AI-generated profile text, updated 1 October 2026. Frameworks and methods described here are author-developed proposals unless the individual source establishes a different status.*
+## Technical work and open discussion
+
+My individual [Internet-Draft on human oversight](https://datatracker.ietf.org/doc/draft-ehstand-oversight-acts/) proposes terminology for observing, checking, deciding and releasing in automated and agentic systems. It is an individual proposal, not an adopted IETF standard.
+
+I participate in three W3C Community Groups: [AI Knowledge Representation](https://www.w3.org/community/aikr/), [AI Agent Memory Interoperability](https://www.w3.org/community/ai-agent-memory-interop/) and [Agent Conformance and Benchmarking](https://www.w3.org/community/agent-conformance/).
+
+My registration for planned DIN committee work on NLP and AI trustworthiness is confirmed; formal admission is pending. The [dated status](https://huggingface.co/datasets/AndreasEhstand/augmanitai-public-works/blob/main/DIN_STATUS.md) records the scope.
+
+Public materials on stored agent memory include [ten fictional test cases and a reference checker, v0.3](https://doi.org/10.5281/zenodo.23414851), an [earlier conceptual description, v0.2](https://doi.org/10.5281/zenodo.23414159), and an [OWL/SHACL/JSON-LD module, v0.1](https://doi.org/10.5281/zenodo.23414770). These are published proposals and test artefacts; they do not establish deployed-robot performance or a security certification.
+
+## Explore the wider work
+
+- [Start with 24 concrete questions](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/START_HERE.md)
+- [Reading paths and original sources](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/READING_PATHS_PUBLIC.md)
+- [Public works and creative-work catalogue](https://huggingface.co/datasets/AndreasEhstand/augmanitai-public-works)
+- [ORCID](https://orcid.org/0009-0006-3773-7796) · [LinkedIn](https://www.linkedin.com/in/andreas-ehstand/) · [Medium](https://medium.com/@augmanitai)
+
+Each source states its own version, evidence, access conditions and licence. A DOI alone does not establish peer review or effectiveness.
+
+*AI-assisted profile text · 18 October 2026.*
