@@ -10,6 +10,7 @@ These articles approach the same problem from different directions: keeping mean
 
 | Publication | Starting point |
 |---|---|
+| [Revista Inteligencia Artificial · 21 October 2026](https://www.revistainteligenciaartificial.com/2026/10/que-significa-realmente-supervision-humana-de-un-agente/) | What does human oversight mean? A Spanish opinion article distinguishes observing, checking, deciding and authorizing through a fictional insurance case. |
 | [KM Insider](https://kminsider.com/km-and-ai/definition-versioning-ai-assisted-text/) | What happens when a definition changes but an older AI-assisted text remains in use? |
 | [CXO Boardroom](https://cxoboardroom.com/five-questions-for-better-board-approvals/) | What evidence is missing from an approval that looks convincing? |
 | [SwissBoardForum](https://www.swissboardforum.ch/blog/network-briefs-13/ki-in-verwaltungsratsvorlagen-was-der-verwaltungsrat-nachvollziehen-konnen-muss-50) | What should a board be able to trace in an AI-supported paper? |
@@ -37,4 +38,5 @@ Public materials on stored agent memory include [ten fictional test cases and a 
 
 Each source states its own version, evidence, access conditions and licence. A DOI alone does not establish peer review or effectiveness.
 
-*AI-assisted profile text · 18 October 2026.*
+*AI-assisted profile text · article reference added 25 October 2026.*
+
