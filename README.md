@@ -31,7 +31,7 @@ Public materials on stored agent memory include [ten fictional test cases and a 
 
 ## Explore the wider work
 
-- [Human–AI interaction terminology](https://augmanitai.com/en/human-ai-interaction-terminology) · [Download the vocabulary in Turtle](https://augmanitai.com/vocab.ttl)
+- [Human–AI interaction terminology](https://augmanitai.com/en/human-ai-interaction-terminology)
 - [Research questions in German and English](https://augmanitai.com/fragen/?lang=en) · [Machine-readable questions and sources](https://augmanitai.com/machine/)
 - [BallScience4U ball-flight experiment](https://ballscience4u.de/#flugvergleich) · Compare two simulated trajectories by changing the launch angle.
 - [Start with 24 concrete questions](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/START_HERE.md)
