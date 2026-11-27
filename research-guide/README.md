@@ -2,7 +2,15 @@
 
 Read the 100 original answers in [English](https://augmanitai.com/en/faq#themen) or [German](https://augmanitai.com/faq#themen). Each entry in the [machine-readable link catalogue](research-question-links.jsonl) points to the answer, its example and a contact for the subject.
 
+## Worked examples
+
+* [Is a second AI reviewer worth the operator’s time?](robotics-and-agents.md) Compare two ways of checking the same 20 orders.
+* [Why did Mum keep Friday mornings free?](succession-and-local-ai.md) Follow an old promise back to two records in a family business.
+* [Someone approved the AI summary. What did they check?](approval-record.md) Find the delivery charge that changes a procurement decision.
+
 ## Français
+
+Trois situations concrètes à explorer en anglais. [Quand un second agent fait-il gagner du temps à l’équipe qui supervise un robot ?](robotics-and-agents.md) · [Comment retrouver la raison d’une promesse dans les archives d’une entreprise familiale ?](succession-and-local-ai.md) · [Qu’a réellement vérifié la personne qui a validé le comparatif de prix ?](approval-record.md)
 
 Chaque question ouvre directement la réponse en anglais, avec un exemple ou une source.
 
@@ -20,6 +28,8 @@ Chaque question ouvre directement la réponse en anglais, avec un exemple ou une
 Pour votre événement, vous pouvez [lire le programme de Zurich, page 11](https://prestelandpartner.com/pdf/p-and-p-2026-zurich-agenda-73-singlepages.pdf#page=11), puis [contacter Andreas au sujet d’une conférence](https://augmanitai.com/en/vortraege) (page en anglais).
 
 ## Español
+
+Tres ejemplos prácticos en inglés. [¿Cuándo ahorra tiempo un segundo agente al equipo que supervisa un robot?](robotics-and-agents.md) · [¿Por qué hizo esa promesa la fundadora y qué documento lo demuestra?](succession-and-local-ai.md) · [¿Qué comprobó la persona que aprobó la comparación de precios?](approval-record.md)
 
 Cada pregunta lleva directamente a la respuesta en inglés, con un ejemplo o una fuente.
 
