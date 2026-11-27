@@ -15,6 +15,8 @@ I began working with AI daily in 2023. On 23 November 2026 I founded the [AUGMAN
 
 [Explore the research questions in English](https://augmanitai.com/en/faq) · [Fragen auf Deutsch](https://augmanitai.com/faq)
 
+[Guide en français](research-guide/README.md#français) · [Guía en español](research-guide/README.md#español) · [Machine-readable catalogue of 100 public questions](research-guide/research-question-links.jsonl)
+
 ## Recent writing
 
 These articles approach the same problem from different directions: keeping meaning, experience and responsibility visible as more work passes between people and intelligent systems.
