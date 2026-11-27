@@ -17,6 +17,8 @@ Chaque question ouvre directement la réponse en anglais, avec un exemple ou une
 9. [Au tennis, que devient la trajectoire si je change seulement l’angle de départ ?](https://augmanitai.com/en/faq#frage-087) Le simulateur affiche deux trajectoires et en marque les sommets, à vitesse et rotation constantes.
 10. [Puis-je voir un extrait de conférence avant d’inviter l’intervenant ?](https://augmanitai.com/en/faq#frage-094) Dans un extrait tourné à Zurich, Andreas Ehstand explique en anglais comment une simple intention devient une promesse dans un scénario fictif de vente d’art.
 
+Pour votre événement, vous pouvez [lire le programme de Zurich, page 11](https://prestelandpartner.com/pdf/p-and-p-2026-zurich-agenda-73-singlepages.pdf#page=11), puis [contacter Andreas au sujet d’une conférence](https://augmanitai.com/en/vortraege) (page en anglais).
+
 ## Español
 
 Cada pregunta lleva directamente a la respuesta en inglés, con un ejemplo o una fuente.
@@ -31,3 +33,5 @@ Cada pregunta lleva directamente a la respuesta en inglés, con un ejemplo o una
 8. [Al mirar una obra hecha con IA, ¿cómo distingo las decisiones del artista?](https://augmanitai.com/en/faq#frage-073) El texto junto a la obra permite comparar la idea que formuló el artista con la ilustración identificada como generada por IA.
 9. [En tenis, ¿qué le pasa a la trayectoria si solo cambio el ángulo de salida de la pelota?](https://augmanitai.com/en/faq#frage-087) El simulador mantiene fijos la velocidad y el efecto, dibuja las dos trayectorias y señala la altura máxima de cada una.
 10. [¿Puedo ver al ponente en acción antes de invitarlo a nuestro encuentro?](https://augmanitai.com/en/faq#frage-094) En un breve vídeo de Zúrich, Andreas Ehstand explica en inglés cómo una intención pasa a ser una promesa en una venta de arte ficticia.
+
+Para su evento, puede [consultar el programa de Zúrich, página 11](https://prestelandpartner.com/pdf/p-and-p-2026-zurich-agenda-73-singlepages.pdf#page=11), y [contactar con Andreas para una conferencia](https://augmanitai.com/en/vortraege) (página en inglés).
