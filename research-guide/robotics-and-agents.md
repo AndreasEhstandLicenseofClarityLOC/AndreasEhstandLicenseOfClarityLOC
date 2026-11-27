@@ -4,6 +4,8 @@ Zwei Kisten stehen bereit. Die Auftragsnummer entscheidet, welche gemeint ist. D
 
 Andreas Ehstand’s [two-box example](https://augmanitai.com/en/works/#swarm-paper16) asks when a robot should ask for help. Here is a related question for an industrial R&D team. Can another agent spot the wrong box before the operator accepts the handover?
 
+[Try the live calculator](https://huggingface.co/spaces/AndreasEhstand/robot-handover-review) to see how the result changes as each check takes longer. It works in English and German.
+
 **Try it on paper.** Give the team 20 order cards with pictures of two labelled boxes. The first agent proposes a box for each order. The operator accepts or corrects each choice. Save those decisions. On a copy, a second agent compares each choice with the original order. Only flagged cards go back to the operator, who checks each one and makes the final choice. Score both copies against the same answer key afterwards. No robot moves.
 
 **Worked example.** Suppose four wrong choices remain after the first round. The replay catches three of those four. It also flags two correct choices. Allow one minute to review each flag and three minutes to fix each wrong choice found later using the key.
