@@ -4,6 +4,17 @@ Founder of AUGMANITAI. I explore how working with AI changes the way we think, c
 
 My work connects human performance and learning with language, knowledge continuity, creative practice, agents and robotics. Earlier work in research and teaching at the University of Bayreuth and TU Dortmund, alongside more than two decades of performance coaching, still shapes the questions I ask.
 
+## Research and collaboration
+
+I began working with AI daily in 2023. On 23 November 2026 I founded the [AUGMANITAI Power User Research programme](https://doi.org/10.5281/zenodo.24471266) to study which skills people develop through sustained work with AI and how others can learn them.
+
+- **For AI labs.** I used public Kepler data to count how often its search software detected a deliberately added dip in starlight. The analysis covers 18,978 test signals. [Findings and NASA data](https://augmanitai.com/en/works/#swarm-paper20) · [Discuss a research question](https://augmanitai.com/en/autor/#lab-research)
+- **For founders and families.** What would you want the next generation to understand about a decision you made? My work on digital immortality asks how your own words and the reasons behind that decision can stay accessible. [Explore founder knowledge and succession](https://augmanitai.com/en/vermaechtnis)
+- **For teams and event organisers.** What could your team do with several AI agents working on the same task? [Explore AI agent training](https://augmanitai.com/en/swarm-training-starnberg/) · [Invite me to speak](https://augmanitai.com/en/vortraege)
+- **For robotics and the arts.** [Explore how people work alongside robots](https://augmanitai.com/en/robmanitai) or [see how a research concept becomes an artwork](https://augmanitai.com/en/kunst).
+
+[Explore the research questions in English](https://augmanitai.com/en/faq) · [Fragen auf Deutsch](https://augmanitai.com/faq)
+
 ## Recent writing
 
 These articles approach the same problem from different directions: keeping meaning, experience and responsibility visible as more work passes between people and intelligent systems.
