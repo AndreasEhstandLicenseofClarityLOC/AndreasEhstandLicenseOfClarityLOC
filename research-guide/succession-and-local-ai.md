@@ -32,6 +32,10 @@ The daughter can check the delivery record for the spare and the current service
 
 Andreas Ehstand describes how a handover can record the reason for an exception. The Oral History Association explains how interviewees can agree to specific uses of their recordings. [Handover article, in German](https://www.business-wissen.de/artikel/debriefing-wie-sie-erfahrungswissen-uebergeben/) · [Interview guidance](https://oralhistory.org/best-practices/)
 
-Which decision would your successor want to ask about? [Discuss it with Andreas Ehstand](mailto:andreas.ehstand@augmanitai.com?subject=Family%20business%20succession).
+### See a working archive and discuss a handover
+
+The Friday story above is fictional. In a separate public work sample, you can [see how Andreas Ehstand made his own archive searchable and try the search](https://augmanitai.com/en/swarm-training-starnberg/#practice-evidence).
+
+Which decision would your successor want to ask about? [Discuss a team session and see what to include in a first enquiry](https://augmanitai.com/en/swarm-training-starnberg/#saturday-enquiry), or [email Andreas directly about succession](mailto:andreas.ehstand@augmanitai.com?subject=Family%20business%20succession).
 
 AI helped write this fictional example. It contains no client records.
