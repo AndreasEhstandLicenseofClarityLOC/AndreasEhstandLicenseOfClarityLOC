@@ -29,14 +29,26 @@ These articles approach the same problem from different directions: keeping mean
 | [SwissBoardForum](https://www.swissboardforum.ch/blog/network-briefs-13/ki-in-verwaltungsratsvorlagen-was-der-verwaltungsrat-nachvollziehen-konnen-muss-50) | What should a board be able to trace in an AI-supported paper? |
 | [business-wissen.de: knowledge transfer](https://www.business-wissen.de/artikel/debriefing-wie-sie-erfahrungswissen-uebergeben/) | How can the reasoning behind experience be passed on? |
 | [business-wissen.de: AI outputs](https://www.business-wissen.de/artikel/ki-einsetzen-so-erkennen-sie-falsche-ki-ergebnisse/) | How can an apparently plausible answer be examined? |
+| [The European Scientist](https://www.europeanscientist.com/en/features/an-ai-explanation-is-not-evidence-of-human-review/) | Why is an AI explanation not evidence that a human reviewed the result? |
+| [International Affairs Forum: The Forecast Lost Its If](https://www.ia-forum.org/Content/ViewInternalDocument.cfm?ContentID=23552) | What happens to the conditions of a forecast when it travels into a decision? |
+| [Sports Video Group · 30 October 2026](https://www.sportsvideo.org/2026/10/30/the-approval-click-what-live-production-review-really-catches/) | What does an approval click in live production actually catch? |
+| [Public Spectrum](https://publicspectrum.co/easier-to-read-easier-to-miss-what-a-plain-english-rewrite-can-leave-out/) | What can a plain-English rewrite leave out? |
+| [Gebiedsontwikkeling.nu (Dutch)](https://www.gebiedsontwikkeling.nu/artikelen/wat-het-plan-niet-onthoudt/) | What does a development plan fail to remember? |
+| [Learning Guild](https://www.learningguild.com/articles/training-the-second-skill-teaching-people-to-check-ai-not-just-use-it) | How can people be trained to check AI, not just use it? |
 
 My writing also appears in **Private Wealth Voices**, published by Prestel & Partner. The July 2026 essay explores a founder’s judgement and the possible role of local AI in knowledge continuity.
+
+**Author and expert pages:** [Learning Guild](https://www.learningguild.com/author/andreas-ehstand) · [KM Insider](https://kminsider.com/author/andreas-ehstand/) · [business-wissen.de](https://www.business-wissen.de/autor/andreas-ehstand/) · [BVMID expert profile](https://bvmid.de/experten-bvmid/herr-andreas-ehstand_8493_0.htm)
+
+**Coverage:** [BTW Media on the Internet-Draft](https://btw.media/en/human-approval-not-evidence-agent-check) ("an agent's approval flag is not a human check").
+
+**Roles:** Member of the [AI Future Council](https://www.swissfutureinstitute.ch/about/ai-future-council/) of the Swiss Future Institute · Speaker profiles at [Nordic Speakers](https://nordicspeakers.no/foredragsholdere/andreas-ehstand/), [Executive Speakers](https://executivespeakers.com.au/speakers/andreas-ehstand/), [Shortlist Speakers](https://www.shortlistspeakers.com/speakers/andreas-ehstand) and [Speakify](https://www.wearespeakify.com/speaker/andreas-ehstand).
 
 ## Technical work and open discussion
 
 My individual [Internet-Draft on human oversight](https://datatracker.ietf.org/doc/draft-ehstand-oversight-acts/) proposes terminology for observing, checking, deciding and releasing in automated and agentic systems. It is an individual proposal, not an adopted IETF standard.
 
-I participate in three W3C Community Groups: [AI Knowledge Representation](https://www.w3.org/community/aikr/), [AI Agent Memory Interoperability](https://www.w3.org/community/ai-agent-memory-interop/) and [Agent Conformance and Benchmarking](https://www.w3.org/community/agent-conformance/).
+I participate in three W3C Community Groups: [AI Knowledge Representation](https://www.w3.org/community/aikr/), [AI Agent Memory Interoperability](https://www.w3.org/community/ai-agent-memory-interop/) and [Agent Conformance and Benchmarking](https://www.w3.org/community/agent-conformance/). Current contribution to the AI KR trust vocabulary: [oversight records, w3c-cg/aikr-trust#12](https://github.com/w3c-cg/aikr-trust/pull/12).
 
 My registration for planned DIN committee work on NLP and AI trustworthiness is confirmed; formal admission is pending. The [dated status](https://huggingface.co/datasets/AndreasEhstand/augmanitai-public-works/blob/main/DIN_STATUS.md) records the scope.
 
@@ -54,5 +66,5 @@ Public materials on stored agent memory include [ten fictional test cases and a 
 
 Each source states its own version, evidence, access conditions and licence. A DOI alone does not establish peer review or effectiveness.
 
-*AI-assisted profile text · article reference added 25 October 2026.*
+*AI-assisted profile text · updated 9 December 2026.*
 
