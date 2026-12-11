@@ -32,6 +32,8 @@ The daughter can check the delivery record for the spare and the current service
 
 Andreas Ehstand describes how a handover can record the reason for an exception. The Oral History Association explains how interviewees can agree to specific uses of their recordings. [Handover article, in German](https://www.business-wissen.de/artikel/debriefing-wie-sie-erfahrungswissen-uebergeben/) · [Interview guidance](https://oralhistory.org/best-practices/)
 
+For the family office perspective, [read Andreas Ehstand’s essay on preserving a founder’s decision-making knowledge](https://prestelandpartner.com/pdf/p-and-p-2026-privatewealthvoices-july-edition-v5-singlepages.pdf#page=10) in the July 2026 issue of *Private Wealth Voices* (Prestel & Partner, p. 10).
+
 ### See a working archive and discuss a handover
 
 The Friday story above is fictional. In a separate public work sample, you can [see how Andreas Ehstand made his own archive searchable and try the search](https://augmanitai.com/en/swarm-training-starnberg/#practice-evidence).
