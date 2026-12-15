@@ -1,0 +1,727 @@
+{
+  "cases": {
+    "ESTABLISHED": 8,
+    "NOT_EVALUABLE": 27
+  },
+  "cases_matching": 35,
+  "changes": {
+    "CARRY_FORWARD": 2,
+    "NOT_EVALUABLE": 1,
+    "REVIEW_REQUIRED": 3,
+    "UNCHANGED": 1
+  },
+  "changes_matching": 7,
+  "checks": {
+    "invalid/01-meeting-record-alone.json": {
+      "actual": {
+        "reasons": [
+          "MEETING_RECORD_ALONE",
+          "NO_REVIEW_RECEIPT"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "MEETING_RECORD_ALONE"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/02-meeting-record-with-digest-no-receipt.json": {
+      "actual": {
+        "reasons": [
+          "MEETING_RECORD_ALONE",
+          "NO_REVIEW_RECEIPT"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "MEETING_RECORD_ALONE"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/03-subject-digest-mismatch.json": {
+      "actual": {
+        "reasons": [
+          "SUBJECT_DIGEST_MISMATCH"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "SUBJECT_DIGEST_MISMATCH"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/04-agent-reviewer.json": {
+      "actual": {
+        "reasons": [
+          "REVIEWER_NOT_HUMAN"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "REVIEWER_NOT_HUMAN"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/05-reviewer-lacks-role.json": {
+      "actual": {
+        "reasons": [
+          "REVIEWER_LACKS_ROLE"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "REVIEWER_LACKS_ROLE"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/06-reviewer-not-in-participant-set.json": {
+      "actual": {
+        "reasons": [
+          "REVIEWER_NOT_IN_PARTICIPANT_SET"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "REVIEWER_NOT_IN_PARTICIPANT_SET"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/07-participant-set-digest-mismatch.json": {
+      "actual": {
+        "reasons": [
+          "UNKNOWN_PARTICIPANT_SET"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "UNKNOWN_PARTICIPANT_SET"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/08-tampered-signature.json": {
+      "actual": {
+        "reasons": [
+          "INVALID_SIGNATURE"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "INVALID_SIGNATURE"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/09-untrusted-key.json": {
+      "actual": {
+        "reasons": [
+          "UNTRUSTED_KEY"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "UNTRUSTED_KEY"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/10-review-outside-roster-validity.json": {
+      "actual": {
+        "reasons": [
+          "REVIEW_OUTSIDE_ROSTER_VALIDITY"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "REVIEW_OUTSIDE_ROSTER_VALIDITY"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/11-approval-is-not-review.json": {
+      "actual": {
+        "reasons": [
+          "ACTION_NOT_ACCEPTED"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "ACTION_NOT_ACCEPTED"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/12-quorum-not-met.json": {
+      "actual": {
+        "reasons": [
+          "QUORUM_NOT_MET"
+        ],
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "QUORUM_NOT_MET"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/13-old-receipt-for-current-team.json": {
+      "actual": {
+        "reasons": [
+          "PARTICIPANT_SET_MISMATCH"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "PARTICIPANT_SET_MISMATCH"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/14-unknown-configuration.json": {
+      "actual": {
+        "reasons": [
+          "UNKNOWN_CONFIGURATION"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "UNKNOWN_CONFIGURATION"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/15-reviewer-key-not-bound.json": {
+      "actual": {
+        "reasons": [
+          "REVIEWER_KEY_NOT_BOUND"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "REVIEWER_KEY_NOT_BOUND"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/16-no-evidence.json": {
+      "actual": {
+        "reasons": [
+          "NO_REVIEW_RECEIPT"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "NO_REVIEW_RECEIPT"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/17-missing-subject-digest.json": {
+      "actual": {
+        "reasons": [
+          "MISSING_SUBJECT_DIGEST"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "MISSING_SUBJECT_DIGEST"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/18-unsupported-claim-kind.json": {
+      "actual": {
+        "reasons": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "UNSUPPORTED_CLAIM"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/19-quorum-needs-distinct-reviewers.json": {
+      "actual": {
+        "reasons": [
+          "QUORUM_NOT_MET"
+        ],
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "QUORUM_NOT_MET"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/20-invalid-configuration.json": {
+      "actual": {
+        "reasons": [
+          "INVALID_CONFIGURATION"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "INVALID_CONFIGURATION"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/21-configuration-digest-mismatch.json": {
+      "actual": {
+        "reasons": [
+          "CONFIGURATION_DIGEST_MISMATCH"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "CONFIGURATION_DIGEST_MISMATCH"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/22-duplicate-principal-in-roster.json": {
+      "actual": {
+        "reasons": [
+          "INVALID_PARTICIPANT_SET"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "INVALID_PARTICIPANT_SET"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/23-one-key-bound-to-two-principals.json": {
+      "actual": {
+        "reasons": [
+          "INVALID_PARTICIPANT_SET"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "INVALID_PARTICIPANT_SET"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/24-not-a-digest-value.json": {
+      "actual": {
+        "reasons": [
+          "INVALID_SUBJECT_DIGEST"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "INVALID_SUBJECT_DIGEST"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/25-approved-cannot-be-review-action.json": {
+      "actual": {
+        "reasons": [
+          "INVALID_CONFIGURATION"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "INVALID_CONFIGURATION"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/26-public-key-alias-quorum.json": {
+      "actual": {
+        "reasons": [
+          "INVALID_PARTICIPANT_SET"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "INVALID_PARTICIPANT_SET"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "invalid/27-non-rfc3339-timestamp.json": {
+      "actual": {
+        "reasons": [
+          "INVALID_TIMESTAMP"
+        ],
+        "reviewers": [],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "INVALID_TIMESTAMP"
+        ],
+        "verdict": "NOT_EVALUABLE"
+      },
+      "match": true
+    },
+    "valid/01-one-human-review.json": {
+      "actual": {
+        "reasons": [],
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "expected": {
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "match": true
+    },
+    "valid/02-quorum-of-two.json": {
+      "actual": {
+        "reasons": [],
+        "reviewers": [
+          "alice",
+          "bob"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "expected": {
+        "reviewers": [
+          "alice",
+          "bob"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "match": true
+    },
+    "valid/03-rejected-decision-still-review.json": {
+      "actual": {
+        "reasons": [],
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "expected": {
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "match": true
+    },
+    "valid/04-historical-claim-after-change.json": {
+      "actual": {
+        "reasons": [],
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "expected": {
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "match": true
+    },
+    "valid/05-fresh-review-after-change.json": {
+      "actual": {
+        "reasons": [],
+        "reviewers": [
+          "carol"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "expected": {
+        "reviewers": [
+          "carol"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "match": true
+    },
+    "valid/06-meeting-record-plus-receipt.json": {
+      "actual": {
+        "reasons": [],
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "expected": {
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "match": true
+    },
+    "valid/07-validity-boundary-inclusive.json": {
+      "actual": {
+        "reasons": [],
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "expected": {
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "match": true
+    },
+    "valid/08-alice-newer-snapshot-fresh.json": {
+      "actual": {
+        "reasons": [],
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "expected": {
+        "reviewers": [
+          "alice"
+        ],
+        "verdict": "ESTABLISHED"
+      },
+      "match": true
+    }
+  },
+  "pair_differences": [
+    "evidence.receipts",
+    "id"
+  ],
+  "positive_case_decisions": {
+    "approved": 8,
+    "rejected": 1
+  },
+  "positive_case_receipt_fields": [
+    "action",
+    "configurationDigest",
+    "decision",
+    "participantSetDigest",
+    "profile",
+    "receiptId",
+    "reviewedAt",
+    "reviewer",
+    "subjectDigest"
+  ],
+  "pycryptodomex": "3.23.0",
+  "python": "3.14.4",
+  "reassessments": {
+    "change-01-same-snapshot": {
+      "actual": {
+        "lostReason": [],
+        "status": "UNCHANGED",
+        "still": [
+          "alice"
+        ]
+      },
+      "expected": {
+        "status": "UNCHANGED",
+        "still": [
+          "alice"
+        ]
+      },
+      "match": true
+    },
+    "change-02-unrelated-additions": {
+      "actual": {
+        "lostReason": [],
+        "status": "CARRY_FORWARD",
+        "still": [
+          "alice"
+        ]
+      },
+      "expected": {
+        "status": "CARRY_FORWARD",
+        "still": [
+          "alice"
+        ]
+      },
+      "match": true
+    },
+    "change-03-reviewer-role-lost": {
+      "actual": {
+        "lostReason": [
+          "REVIEWER_LACKS_ROLE"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "still": []
+      },
+      "expected": {
+        "lostReason": [
+          "REVIEWER_LACKS_ROLE"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "still": []
+      },
+      "match": true
+    },
+    "change-04-reviewer-key-rotated": {
+      "actual": {
+        "lostReason": [
+          "REVIEWER_KEY_NOT_BOUND"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "still": []
+      },
+      "expected": {
+        "lostReason": [
+          "REVIEWER_KEY_NOT_BOUND"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "still": []
+      },
+      "match": true
+    },
+    "change-05-quorum-two-bob-removed": {
+      "actual": {
+        "lostReason": [
+          "REVIEWER_REMOVED"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "still": [
+          "alice"
+        ]
+      },
+      "expected": {
+        "lostReason": [
+          "REVIEWER_REMOVED"
+        ],
+        "status": "REVIEW_REQUIRED",
+        "still": [
+          "alice"
+        ]
+      },
+      "match": true
+    },
+    "change-06-unrelated-bob-removed-alice-sufficient": {
+      "actual": {
+        "lostReason": [],
+        "status": "CARRY_FORWARD",
+        "still": [
+          "alice"
+        ]
+      },
+      "expected": {
+        "status": "CARRY_FORWARD",
+        "still": [
+          "alice"
+        ]
+      },
+      "match": true
+    },
+    "change-07-basis-not-established": {
+      "actual": {
+        "reasons": [
+          "BASIS_NOT_ESTABLISHED"
+        ],
+        "status": "NOT_EVALUABLE"
+      },
+      "expected": {
+        "reasons_incl": [
+          "BASIS_NOT_ESTABLISHED"
+        ],
+        "status": "NOT_EVALUABLE"
+      },
+      "match": true
+    }
+  },
+  "script_sha256": "7039c3f4d8667f300845422368c0fa499d5ff96659e4d6071799c88ad21d81e2",
+  "source": "https://github.com/zhaoxinghua09-cell/team-change-evidence/tree/218a2149a14ff9b32479dc30cf20eba77c0d147d"
+}
