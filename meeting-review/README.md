@@ -5,6 +5,8 @@ Andreas Ehstand · Individual discussion note · 15 December 2026
 
 [Read the public discussion](https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0001.html) · [Join the Community Group](https://www.w3.org/community/hai-teams/join) · [Group and scope](https://www.w3.org/community/hai-teams/)
 
+[Interactive demo and 90-second walkthrough](https://augmanitai.com/en/meeting-review/)
+
 [See the separate run of 35 review cases and seven team changes](run.md)
 
 ## Start with two records
