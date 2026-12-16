@@ -28,6 +28,12 @@ Did the examination happen **before publication**? A review timestamp is a claim
 
 What happens in your format if a record arrives after publication but describes an earlier review? Can a receiver distinguish the evidence it had when it published from the evidence it can reconstruct later?
 
+### A public publishing run
+
+In the *Content Negotiation by Profile* run, Echidna records the address of the published version and when it reported publication. The run cites a Dataset Exchange Working Group resolution to publish working drafts automatically. Whether a person reviewed that version before publication and what review evidence the publisher had at the time remain open in these records. [Run status](https://labs.w3.org/echidna/api/status?id=2f5eb4e4-1688-4cc7-9364-7aae929d494b) · [Resolution](https://www.w3.org/2023/08/23-dxwg-minutes.html#r02) · [Published draft](https://www.w3.org/TR/2026/WD-dx-prof-conneg-20260703/)
+
+[Zhao’s public walkthrough of the two test records](https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0003.html)
+
 ## Contribute one field or one reading
 
 Choose the part you know best.
