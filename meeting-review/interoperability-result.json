@@ -1,0 +1,45 @@
+{
+  "engines": {
+    "RDFLib": "7.6.0",
+    "Oxigraph": "0.5.14"
+  },
+  "paths": [
+    "RDFLib reads JSON-LD",
+    "Oxigraph reads JSON-LD",
+    "RDFLib reads Oxigraph N-Triples",
+    "Oxigraph reads RDFLib N-Triples"
+  ],
+  "unchanged_source_documents_per_path": 9,
+  "identical_team_change_outcomes_per_path": 7,
+  "outcomes": {
+    "UNCHANGED": 1,
+    "CARRY_FORWARD": 2,
+    "REVIEW_REQUIRED": 3,
+    "NOT_EVALUABLE": 1
+  },
+  "policy_counterexample": {
+    "same_projected_record": {
+      "subject_digest": "sha256:1061a756a85522a07902f2344749da619f22863b7e576c657523b8ec61da6f49",
+      "original_roster_digest": "sha256:b42bfdbd420f3bad6e1c364456588ab436466962ec7f008d2717638ef47b0a86",
+      "receiving_roster_digest": "sha256:3b45c4f5365084a7a7949035bd5d040a089a6909c9536c81021d4645ded0fbda",
+      "historical_verdict": "ESTABLISHED",
+      "remaining_qualified_reviewers": [
+        "alice"
+      ]
+    },
+    "different_outcomes": [
+      {
+        "case": "change-05-quorum-two-bob-removed",
+        "review_policy_digest": "sha256:9c00d46fec71bf8c93dd4cfc158f24809b6e6929746cda18c6c0b541f3755ba9",
+        "required_reviewers": 2,
+        "receiving_review_status": "REVIEW_REQUIRED"
+      },
+      {
+        "case": "change-06-unrelated-bob-removed-alice-sufficient",
+        "review_policy_digest": "sha256:99995ce49ef83be2c9efec9e7a8255c8f7b38cf994a0b10a7f2e0e4bd3fc509d",
+        "required_reviewers": 1,
+        "receiving_review_status": "CARRY_FORWARD"
+      }
+    ]
+  }
+}

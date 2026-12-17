@@ -62,4 +62,13 @@ assert summaries[0] == summaries[1]
 assert statuses == ["REVIEW_REQUIRED", "CARRY_FORWARD"]
 ```
 
+## Reproducing all four exchange paths
+
+The recorded run used Python 3.14.4 and the versions listed in [handoff-requirements.txt](handoff-requirements.txt). From `meeting-review` with those dependencies available, the following commands recreate the input graph and run the four paths. The export retrieves nine source files from the pinned TCEP revision and checks their SHA-256 digests. The replay uses the generated bundle and one pinned TCEP evaluator. [Exporter and replay](handoff.py) · [Cross-engine test](interoperability.py) · [Expected result](interoperability-result.json)
+
+```sh
+python -B handoff.py export reference-bundle.jsonld
+python -B interoperability.py
+```
+
 The seven source transitions are Xinghua Zhao’s published tests. The evidence exchange and the counterexample for the reduced summary are the experiments reported here. [Pinned fixtures](https://github.com/zhaoxinghua09-cell/team-change-evidence/tree/218a2149a14ff9b32479dc30cf20eba77c0d147d/cases)
