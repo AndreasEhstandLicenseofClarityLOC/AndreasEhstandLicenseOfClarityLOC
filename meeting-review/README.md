@@ -9,6 +9,8 @@ Andreas Ehstand · Individual discussion note · 15 December 2026
 
 [See the separate run of 35 review cases and seven team changes](run.md)
 
+[A counterexample for review records across team changes](policy-handoff.md)
+
 ## Start with two records
 
 Xinghua Zhao contributed [TCEP 0.1](https://github.com/zhaoxinghua09-cell/team-change-evidence/blob/218a2149a14ff9b32479dc30cf20eba77c0d147d/README.md) to the conversation. Open the two files below. Compare the meeting record first. Then look for the evidence that a particular person examined a specific text.
