@@ -1,0 +1,10 @@
+case,timing_or_policy,program_version,prior_access_to_expected_results,observed_effect,last_point_to_intervene,public_evidence,remaining_unknown
+timing,before_decision,,,,,,
+timing,between,,,,,,
+timing,after_write,,,,,,
+timing,never,,,,,,
+pending_orders,B,,,,,,
+pending_orders,C,,,,,,
+pending_orders,D,,,,,,
+pending_orders,E,,,,,,
+pending_orders,L,,,,,,

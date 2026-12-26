@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-26",
+  "method": "Local SQLite. Reference answers known. No independent reproduction.",
+  "timing": {
+    "source": "https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0006.html",
+    "archive": "https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/att-0006/HAI-Teams-v02.zip",
+    "sha256": "4e8706eaaba4edd6ac68eefe07dcaf17e2ba11464843f9680afe8f2a34f69559",
+    "scope": "Availability of the supplied check result in a local queue. No actual publication or authority check.",
+    "record_sha256": "e7cd11c6312de5692a801640ecde958c54629c36736042352858139c8dd19b91",
+    "runs": [
+      {
+        "policy": "check_at_decision",
+        "withhold_report": "never",
+        "queued": 1,
+        "committed": 1,
+        "visible_at_end": 1,
+        "markers_at_end": 1
+      },
+      {
+        "policy": "recheck_at_write",
+        "withhold_report": "never",
+        "queued": 1,
+        "committed": 1,
+        "visible_at_end": 1,
+        "markers_at_end": 1
+      },
+      {
+        "policy": "check_at_decision",
+        "withhold_report": "before_decision",
+        "queued": 0,
+        "committed": 0,
+        "visible_at_end": 0,
+        "markers_at_end": 0
+      },
+      {
+        "policy": "recheck_at_write",
+        "withhold_report": "before_decision",
+        "queued": 0,
+        "committed": 0,
+        "visible_at_end": 0,
+        "markers_at_end": 0
+      },
+      {
+        "policy": "check_at_decision",
+        "withhold_report": "between",
+        "queued": 1,
+        "committed": 1,
+        "visible_at_end": 0,
+        "markers_at_end": 1
+      },
+      {
+        "policy": "recheck_at_write",
+        "withhold_report": "between",
+        "queued": 1,
+        "committed": 0,
+        "visible_at_end": 0,
+        "markers_at_end": 0
+      },
+      {
+        "policy": "check_at_decision",
+        "withhold_report": "after_write",
+        "queued": 1,
+        "committed": 1,
+        "visible_at_end": 0,
+        "markers_at_end": 1
+      },
+      {
+        "policy": "recheck_at_write",
+        "withhold_report": "after_write",
+        "queued": 1,
+        "committed": 1,
+        "visible_at_end": 0,
+        "markers_at_end": 1
+      }
+    ]
+  },
+  "policy": {
+    "source": "https://gist.github.com/kkrlstrm/301a6d80d981339e96f635bb07e9dba6/7194bdd5a70dd6a431f01a3fb3405b0780ece75d",
+    "sha256": "50873d140bd6d112f87c0bfcf51867e6efcf13dc7978d1270c8330286944946e",
+    "file": "policy_change_v2.py",
+    "scope": "Only the supplied policy history is considered. Reorderings are runs within cases.",
+    "matches": 15,
+    "additional_orders": 22,
+    "rows": {
+      "A": {
+        "observed": {
+          "answer": [
+            "covered",
+            "sufficient"
+          ],
+          "policy_reason": "enough_people",
+          "distinct_people": 1,
+          "governing": [
+            "P1"
+          ],
+          "required_counts": [
+            1
+          ]
+        },
+        "additional_orders": 0
+      },
+      "B": {
+        "observed": {
+          "answer": [
+            "covered",
+            "insufficient"
+          ],
+          "policy_reason": "too_few_people",
+          "distinct_people": 1,
+          "governing": [
+            "P2"
+          ],
+          "required_counts": [
+            2
+          ]
+        },
+        "additional_orders": 1
+      },
+      "B2": {
+        "observed": {
+          "answer": [
+            "covered",
+            "sufficient"
+          ],
+          "policy_reason": "enough_people",
+          "distinct_people": 2,
+          "governing": [
+            "P2"
+          ],
+          "required_counts": [
+            2
+          ]
+        },
+        "additional_orders": 3
+      },
+      "B3": {
+        "observed": {
+          "answer": [
+            "covered",
+            "insufficient"
+          ],
+          "policy_reason": "too_few_people",
+          "distinct_people": 1,
+          "governing": [
+            "P2"
+          ],
+          "required_counts": [
+            2
+          ]
+        },
+        "additional_orders": 3
+      },
+      "C": {
+        "observed": {
+          "answer": [
+            "covered",
+            "sufficient"
+          ],
+          "policy_reason": "enough_people",
+          "distinct_people": 1,
+          "governing": [
+            "P1"
+          ],
+          "required_counts": [
+            1
+          ]
+        },
+        "additional_orders": 1
+      },
+      "D": {
+        "observed": {
+          "answer": [
+            "covered",
+            "indeterminate"
+          ],
+          "policy_reason": "missing_policy",
+          "distinct_people": 1,
+          "governing": [],
+          "required_counts": []
+        },
+        "additional_orders": 0
+      },
+      "E": {
+        "observed": {
+          "answer": [
+            "not_covered",
+            "sufficient"
+          ],
+          "policy_reason": "enough_people",
+          "distinct_people": 1,
+          "governing": [
+            "P1"
+          ],
+          "required_counts": [
+            1
+          ]
+        },
+        "additional_orders": 0
+      },
+      "F": {
+        "observed": {
+          "answer": [
+            "covered",
+            "sufficient"
+          ],
+          "policy_reason": "enough_people",
+          "distinct_people": 1,
+          "governing": [
+            "P2"
+          ],
+          "required_counts": [
+            1
+          ]
+        },
+        "additional_orders": 1
+      },
+      "G": {
+        "observed": {
+          "answer": [
+            "covered",
+            "insufficient"
+          ],
+          "policy_reason": "too_few_people",
+          "distinct_people": 1,
+          "governing": [
+            "P2"
+          ],
+          "required_counts": [
+            2
+          ]
+        },
+        "additional_orders": 1
+      },
+      "F2": {
+        "observed": {
+          "answer": [
+            "covered",
+            "sufficient"
+          ],
+          "policy_reason": "enough_people",
+          "distinct_people": 1,
+          "governing": [
+            "P2"
+          ],
+          "required_counts": [
+            1
+          ]
+        },
+        "additional_orders": 1
+      },
+      "H": {
+        "observed": {
+          "answer": [
+            "covered",
+            "sufficient"
+          ],
+          "policy_reason": "enough_people",
+          "distinct_people": 1,
+          "governing": [
+            "P1"
+          ],
+          "required_counts": [
+            1
+          ]
+        },
+        "additional_orders": 1
+      },
+      "I": {
+        "observed": {
+          "answer": [
+            "covered",
+            "sufficient"
+          ],
+          "policy_reason": "enough_people",
+          "distinct_people": 1,
+          "governing": [
+            "P1"
+          ],
+          "required_counts": [
+            1
+          ]
+        },
+        "additional_orders": 1
+      },
+      "J": {
+        "observed": {
+          "answer": [
+            "covered",
+            "insufficient"
+          ],
+          "policy_reason": "too_few_people",
+          "distinct_people": 1,
+          "governing": [
+            "P2"
+          ],
+          "required_counts": [
+            2
+          ]
+        },
+        "additional_orders": 1
+      },
+      "K": {
+        "observed": {
+          "answer": [
+            "covered",
+            "insufficient"
+          ],
+          "policy_reason": "too_few_people",
+          "distinct_people": 1,
+          "governing": [
+            "P2"
+          ],
+          "required_counts": [
+            2
+          ]
+        },
+        "additional_orders": 3
+      },
+      "L": {
+        "observed": {
+          "answer": [
+            "covered",
+            "indeterminate"
+          ],
+          "policy_reason": "conflicting_requirements",
+          "distinct_people": 1,
+          "governing": [
+            "P2",
+            "P3"
+          ],
+          "required_counts": [
+            1,
+            2
+          ]
+        },
+        "additional_orders": 5
+      }
+    }
+  }
+}

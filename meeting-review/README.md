@@ -7,6 +7,8 @@ Andreas Ehstand · Individual discussion note · 15 December 2026
 
 [Interactive demo and 90-second walkthrough](https://augmanitai.com/en/meeting-review/)
 
+[Can I still stop the write? Try the handover experiment in English or German](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/)
+
 [See the separate run of 35 review cases and seven team changes](run.md)
 
 [A counterexample for review records across team changes](policy-handoff.md)
