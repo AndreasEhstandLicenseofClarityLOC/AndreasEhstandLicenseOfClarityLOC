@@ -36,7 +36,7 @@ These articles approach the same problem from different directions: keeping mean
 | [Gebiedsontwikkeling.nu (Dutch)](https://www.gebiedsontwikkeling.nu/artikelen/wat-het-plan-niet-onthoudt/) | What does a development plan fail to remember? |
 | [Learning Guild](https://www.learningguild.com/articles/training-the-second-skill-teaching-people-to-check-ai-not-just-use-it) | How can people be trained to check AI, not just use it? |
 
-My writing also appears in **Private Wealth Voices**, published by Prestel & Partner. The July 2026 essay explores a founder’s judgement and the possible role of local AI in knowledge continuity.
+My essay on local AI and founder knowledge appeared in *Private Wealth Voices* in July 2026 and again in the December [Editor’s Picks, pp. 32–39](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=32). [See the selection and sources](https://augmanitai.com/en/#pwv-picks-2026).
 
 **Author and expert pages:** [Learning Guild](https://www.learningguild.com/author/andreas-ehstand) · [KM Insider](https://kminsider.com/author/andreas-ehstand/) · [business-wissen.de](https://www.business-wissen.de/autor/andreas-ehstand/) · [BVMID expert profile](https://bvmid.de/experten-bvmid/herr-andreas-ehstand_8493_0.htm)
 
