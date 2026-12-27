@@ -34,9 +34,9 @@ For the [handover experiment](https://andreasehstandlicenseofclarityloc.github.i
 
 ## Charakter des Angebots / Nature of the offering
 
-Dieses Repository ist ein **nichtkommerzielles, unabhängiges Forschungsvorhaben** (AUGMANITAI — 1000-Term Compendium). Die Inhalte werden unter **CC BY-NC-ND 4.0** (Daten) und **Apache-2.0** (Code) veröffentlicht. Es werden **keine Einnahmen** erzielt, **keine Werbung** geschaltet und **keine personenbezogenen Daten** von Besuchern erhoben, die über das hinausgehen, was GitHub, Inc. als Hosting-Plattform technisch verarbeitet (siehe [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)).
+Dieses Repository ist ein **unabhängiges Forschungsvorhaben** (AUGMANITAI — 1000-Term Compendium). Die Inhalte werden unter **CC BY-NC-ND 4.0** (Daten) und **Apache-2.0** (Code) veröffentlicht. Es werden **keine Einnahmen** erzielt, **keine Werbung** geschaltet und **keine personenbezogenen Daten** von Besuchern erhoben, die über das hinausgehen, was GitHub, Inc. als Hosting-Plattform technisch verarbeitet (siehe [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)).
 
-This repository is a **non-commercial, independent research project** (AUGMANITAI — 1000-Term Compendium). Contents are published under **CC BY-NC-ND 4.0** (data) and **Apache-2.0** (code). No revenue is generated, no advertising is displayed, and no personal data of visitors is collected beyond what GitHub, Inc. processes as hosting platform (see [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)).
+This repository is a **independent research project** (AUGMANITAI — 1000-Term Compendium). Contents are published under **CC BY-NC-ND 4.0** (data) and **Apache-2.0** (code). No revenue is generated, no advertising is displayed, and no personal data of visitors is collected beyond what GitHub, Inc. processes as hosting platform (see [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)).
 
 ---
 
