@@ -24,6 +24,14 @@ Gemäß § 18 Abs. 2 MStV / According to § 18 (2) MStV:
 
 ---
 
+## Handover experiment · meeting-review/handover
+
+Für die [Übergabeübung](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/#de) gelten die [Hinweise zu Nutzung und Datenschutz](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/#info-de). Die allgemeinen Angaben unten zu Apache 2.0 und zur Begriffssammlung beziehen sich nicht auf diese Übung. Bereits gewährte Rechte bleiben bestehen.
+
+For the [handover experiment](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/#en), see [reuse and privacy](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/#info-en). The general statements below about Apache 2.0 and the terminology collection do not describe this exercise. Existing grants remain in effect.
+
+---
+
 ## Charakter des Angebots / Nature of the offering
 
 Dieses Repository ist ein **nichtkommerzielles, unabhängiges Forschungsvorhaben** (AUGMANITAI — 1000-Term Compendium). Die Inhalte werden unter **CC BY-NC-ND 4.0** (Daten) und **Apache-2.0** (Code) veröffentlicht. Es werden **keine Einnahmen** erzielt, **keine Werbung** geschaltet und **keine personenbezogenen Daten** von Besuchern erhoben, die über das hinausgehen, was GitHub, Inc. als Hosting-Plattform technisch verarbeitet (siehe [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-privacy-statement)).

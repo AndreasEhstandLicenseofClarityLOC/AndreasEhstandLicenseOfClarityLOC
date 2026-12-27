@@ -278,6 +278,13 @@ footer{padding:24px 0 35px;align-items:baseline}footer span{max-width:650px}
 }
 @media(max-width:410px){.pair{grid-template-columns:1fr}.mark{font-size:1.63rem}.lane h3{margin-bottom:3px}.steps{margin-top:4px}.lane{padding-top:9px}}
 @media print{body{background:white;color:#101930}body:before,.actions,header{display:none}.lab,.conclusion,.cell{background:white;box-shadow:none}.lab{break-inside:avoid}body *{color:#101930!important}}
+
+.origin{margin-top:4px}
+.notices{max-width:780px;scroll-margin-top:16px}
+.notices summary{width:fit-content;font-size:.92rem;padding:6px 0}
+.notices h2{font-size:1.75rem;margin-top:18px}
+.intro .notices p{font-size:1.08rem;line-height:1.5}
+.notices[open]{border-bottom:1px solid var(--aug-line);padding-bottom:10px;margin-bottom:18px}
 </style>
 </head>
 <body>
@@ -288,9 +295,37 @@ footer{padding:24px 0 35px;align-items:baseline}footer span{max-width:650px}
 <main>
  <div class="intro">
   <div class="eyebrow"><span lang="en">Human–AI teams · Handover experiment</span><span lang="de">Mensch-KI-Teams · Übergabeversuch</span></div>
+  <div class="meta origin"><span lang="en">AI generated the explanations. The browser runs fixed rules.</span><span lang="de">KI hat die Erklärtexte erstellt. Der Browser führt feste Regeln aus.</span></div>
   <h1><span lang="en">Can I still stop the write?</span><span lang="de">Kann ich den Eintrag noch stoppen?</span></h1>
   <p lang="en">A service has queued a write. If the review result disappears before execution, will the service still go ahead? Change the timing and compare two rules.</p>
   <p lang="de">Ein Dienst hat einen Schreibvorgang vorgemerkt. Was geschieht, wenn das Prüfergebnis vor der Ausführung wegfällt? Ändere den Zeitpunkt und vergleiche zwei Regeln.</p>
+<details id="info" class="notices">
+<summary><span lang="en">Privacy and reuse</span><span lang="de">Datenschutz und Nutzung</span></summary>
+<div lang="en">
+<h2>What leaves my browser?</h2>
+<p>The test runs in memory. It sends no selections or results to the project. Its code sets no cookies and uses no analytics. The saved files stay on your device unless you share them. Public comments on the W3C site are separate.</p>
+<p>Andreas Ehstand is responsible for this page. <a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/IMPRESSUM.md">Contact and address</a>. Serving the page requires your IP address. The legal basis for providing the page is the legitimate interest in reliable, secure public access to the exercise under Article 6(1)(f) GDPR.</p>
+<p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> logs IP addresses for security, even without an account. GitHub may also process the time of the request and browser information. This project keeps no separate visitor logs. GitHub sets retention according to purpose and legal obligations. Processing can take place in the US. GitHub describes the EU–US Data Privacy Framework and standard contractual clauses in its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>, which also explains how to contact GitHub.</p>
+<p>You can request access, correction, erasure or restriction where applicable and lodge a complaint with a data protection authority.</p>
+<p><strong>Right to object.</strong> You may object at any time on grounds relating to your particular situation to processing based on legitimate interests. Use the <a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/IMPRESSUM.md">contact details</a> for this page.</p>
+<h2>What can my team share?</h2>
+<p>Link to the live test. Run your own comparison and report your observations in your own words. No account or submission is required to try it.</p>
+<p>For original protected material in this exercise, including the browser demo, text and results, the existing <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a> terms apply. They permit noncommercial sharing of unchanged material with attribution and a licence link. The general Apache notice is not an additional licence for this exercise. Previous grants, statutory exceptions and third-party rights remain intact. Embedded fonts retain their SIL Open Font Licences.</p>
+<p>Other uses of protected material, including commercial reuse or distribution of adaptations, may require <a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/IMPRESSUM.md">separate permission</a>. The exercise provides no access to private systems.</p>
+</div>
+<div lang="de">
+<h2>Welche Daten verlassen meinen Browser?</h2>
+<p>Der Test läuft im Arbeitsspeicher. Er übermittelt dem Projekt weder deine Auswahl noch Ergebnisse. Der Testcode setzt keine Cookies und nutzt keine Besuchsanalyse. Du entscheidest, ob du gespeicherte Dateien weitergibst. Öffentliche Kommentare auf der W3C-Seite sind davon getrennt.</p>
+<p>Verantwortlich für diese Seite ist Andreas Ehstand. <a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/IMPRESSUM.md">Kontakt und Anschrift</a>. Für den Abruf ist deine IP-Adresse erforderlich. Grundlage ist das berechtigte Interesse, die Übung öffentlich, zuverlässig und sicher zugänglich zu machen, gemäß Art. 6 Abs. 1 Buchst. f DSGVO.</p>
+<p><a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> protokolliert IP-Adressen zu Sicherheitszwecken, auch ohne Konto. GitHub kann außerdem den Abrufzeitpunkt und Angaben zum Browser verarbeiten. Das Projekt führt keine eigenen Besucherprotokolle. GitHub richtet die Speicherdauer nach dem Zweck und rechtlichen Pflichten aus. Eine Verarbeitung in den USA ist möglich. Die <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a> erläutert den EU–US-Datenschutzrahmen und die Standardvertragsklauseln und nennt Kontaktmöglichkeiten.</p>
+<p>Du kannst Auskunft und unter den jeweiligen Voraussetzungen Berichtigung, Löschung oder Einschränkung verlangen. Du kannst dich bei einer Datenschutzaufsichtsbehörde beschweren.</p>
+<p><strong>Widerspruchsrecht.</strong> Du kannst der Verarbeitung auf Grundlage berechtigter Interessen jederzeit aus Gründen widersprechen, die sich aus deiner besonderen Situation ergeben. Hier findest du den <a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/IMPRESSUM.md">Kontakt für diese Seite</a>.</p>
+<h2>Was kann mein Team weitergeben?</h2>
+<p>Du kannst den Test verlinken, eine eigene Auswertung machen und deine Beobachtungen in eigenen Worten veröffentlichen. Für den Test brauchst du kein Konto und musst nichts einreichen.</p>
+<p>Für die eigenen geschützten Bestandteile der Übung einschließlich Browserdemo, Texten und Ergebnissen gilt die bestehende <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/deed.de">CC BY-NC-ND 4.0</a>. Sie erlaubt die unveränderte, nichtkommerzielle Weitergabe mit Namensnennung und Lizenzlink. Der allgemeine Apache-Hinweis erteilt für diese Übung keine zusätzliche Lizenz. Frühere Rechte, gesetzliche Ausnahmen und Rechte Dritter bleiben bestehen. Die eingebetteten Schriften behalten ihre SIL Open Font License.</p>
+<p>Weitere Nutzungen geschützter Inhalte, etwa kommerzielle Verwertung oder das Verbreiten bearbeiteter Fassungen, können eine <a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/IMPRESSUM.md">gesonderte Erlaubnis</a> erfordern. Die Übung eröffnet keinen Zugriff auf interne Systeme.</p>
+</div>
+</details>
  </div>
  <section class="lab" aria-labelledby="question">
   <noscript>JavaScript is required for this local experiment. Für den lokalen Versuch wird JavaScript benötigt.</noscript>
@@ -340,6 +375,9 @@ footer{padding:24px 0 35px;align-items:baseline}footer span{max-width:650px}
   <h2><span lang="en">What could a second team show?</span><span lang="de">Was könnte ein zweites Team zeigen?</span></h2>
   <p lang="en">Which field shows that a change reached the task before it took effect? One observation is enough to start. Name a public format and version, link to the field and describe what remains unknown. Please keep private logs out of public comments.</p>
   <p lang="de">Welches Feld zeigt, dass eine Änderung rechtzeitig bei der Aufgabe ankam? Zum Einstieg reicht eine Beobachtung. Nenne Format und Version, verlinke das öffentliche Feld und beschreibe, was offenbleibt. Private Protokolle gehören nicht in öffentliche Kommentare.</p>
+  <div class="line ui"><a download="observations.csv" href="data:text/csv;base64,Y2FzZSx0aW1pbmdfb3JfcG9saWN5LHByb2dyYW1fdmVyc2lvbixwcmlvcl9hY2Nlc3NfdG9fZXhwZWN0ZWRfcmVzdWx0cyxvYnNlcnZlZF9lZmZlY3QsbGFzdF9wb2ludF90b19pbnRlcnZlbmUscHVibGljX2V2aWRlbmNlLHJlbWFpbmluZ191bmtub3duCnRpbWluZyxiZWZvcmVfZGVjaXNpb24sLCwsLCwKdGltaW5nLGJldHdlZW4sLCwsLCwKdGltaW5nLGFmdGVyX3dyaXRlLCwsLCwsCnRpbWluZyxuZXZlciwsLCwsLApwZW5kaW5nX29yZGVycyxCLCwsLCwsCnBlbmRpbmdfb3JkZXJzLEMsLCwsLCwKcGVuZGluZ19vcmRlcnMsRCwsLCwsLApwZW5kaW5nX29yZGVycyxFLCwsLCwsCnBlbmRpbmdfb3JkZXJzLEwsLCwsLCwK"><span lang="en">Download a blank comparison sheet (CSV)</span><span lang="de">Leeren Vergleichsbogen laden (CSV)</span></a><a href="https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/sqlite-results.json"><span lang="en">View SQLite results (JSON)</span><span lang="de">SQLite-Ergebnisse ansehen (JSON)</span></a></div>
+  <p class="meta" lang="en">The sheet has a field for whether you had already seen the expected results when you ran your test.</p>
+  <p class="meta" lang="de">Im Bogen ist Platz für die Angabe, ob du die erwarteten Ergebnisse bei deinem Test schon kanntest.</p>
   <div class="line ui"><a href="https://www.w3.org/community/hai-teams/2026/12/15/can-your-meeting-tool-tell-a-publisher-which-text-someone-checked/#respond"><span lang="en">Discuss the original exercise</span><span lang="de">Zur Diskussion beim ursprünglichen Versuch</span></a><a href="https://www.w3.org/community/hai-teams/join"><span lang="en">Join the Community Group</span><span lang="de">Der Gruppe beitreten</span></a></div>
   <details class="details">
    <summary><span lang="en">Inputs, observations and limits</span><span lang="de">Quellen, Beobachtungen und Grenzen</span></summary>
@@ -353,13 +391,15 @@ footer{padding:24px 0 35px;align-items:baseline}footer span{max-width:650px}
 </main>
 <footer>
  <span><span lang="en">Andreas Ehstand · Individual experiment · 26 December 2026. The Community Group has not adopted this test. No W3C endorsement is implied.</span><span lang="de">Andreas Ehstand · Eigener Versuch · 26. Dezember 2026. Die Community Group hat diesen Test bislang nicht beschlossen. Er ist kein Standard des W3C.</span></span>
- <div class="line"><a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/tree/main/meeting-review/handover"><span lang="en">Data and notes</span><span lang="de">Daten und Hinweise</span></a><a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/LICENSE">CC BY-NC-ND 4.0</a><a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/IMPRESSUM.md"><span lang="en">Legal notice</span><span lang="de">Impressum</span></a></div>
+ <div class="line"><a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/tree/main/meeting-review/handover"><span lang="en">Data and notes</span><span lang="de">Daten und Hinweise</span></a><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a><a href="https://github.com/AndreasEhstandLicenseofClarityLOC/AndreasEhstandLicenseOfClarityLOC/blob/main/IMPRESSUM.md"><span lang="en">Legal notice</span><span lang="de">Impressum</span></a></div>
 </footer>
 <script>
 "use strict";
 const data={"receipt":"rcpt-alice-001","digest":"sha256:1061a756a85522a07902f2344749da619f22863b7e576c657523b8ec61da6f49","source":"https://lists.w3.org/Archives/Public/public-hai-teams/2026Dec/0006.html","record_sha256":"e7cd11c6312de5692a801640ecde958c54629c36736042352858139c8dd19b91","rows":[{"policy":"check_at_decision","withhold_report":"never","queued":1,"committed":1,"visible_at_end":1,"markers_at_end":1},{"policy":"recheck_at_write","withhold_report":"never","queued":1,"committed":1,"visible_at_end":1,"markers_at_end":1},{"policy":"check_at_decision","withhold_report":"before_decision","queued":0,"committed":0,"visible_at_end":0,"markers_at_end":0},{"policy":"recheck_at_write","withhold_report":"before_decision","queued":0,"committed":0,"visible_at_end":0,"markers_at_end":0},{"policy":"check_at_decision","withhold_report":"between","queued":1,"committed":1,"visible_at_end":0,"markers_at_end":1},{"policy":"recheck_at_write","withhold_report":"between","queued":1,"committed":0,"visible_at_end":0,"markers_at_end":0},{"policy":"check_at_decision","withhold_report":"after_write","queued":1,"committed":1,"visible_at_end":0,"markers_at_end":1},{"policy":"recheck_at_write","withhold_report":"after_write","queued":1,"committed":1,"visible_at_end":0,"markers_at_end":1}],"cases":{"B":{"answer":["covered","insufficient"],"policy_reason":"too_few_people","distinct_people":1,"governing":["P2"],"required_counts":[2]},"C":{"answer":["covered","sufficient"],"policy_reason":"enough_people","distinct_people":1,"governing":["P1"],"required_counts":[1]}}};
 const el=id=>document.getElementById(id);
-let de=(location.hash==='#de'||(location.hash!=='#en'&&navigator.language.startsWith('de')));
+const infoLink=/^#info-(en|de)$/.test(location.hash);
+let de=location.hash==='#de'||location.hash==='#info-de';
+if(infoLink) document.getElementById('info').open=true;
 const tr=(a,b)=>de?b:a;
 const allPoints=['never','before_decision','between','after_write'];
 const methods=['check_at_decision','recheck_at_write'];
@@ -449,6 +489,7 @@ el('save').onclick=()=>{
   setTimeout(()=>URL.revokeObjectURL(link.href),3000);
 };
 render();
+if(infoLink) el('info').scrollIntoView();
 </script>
 </body>
 </html>

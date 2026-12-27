@@ -1,5 +1,7 @@
 # Can I still stop the write?
 
+AI generated the explanatory text. The demo runs fixed rules in your browser. [Privacy and reuse](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/#info-en) · [Datenschutz und Nutzung](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/#info-de)
+
 Andreas Ehstand · Individual experiment · 26 December 2026
 
 **[Run the experiment](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/#en)** · **[Auf Deutsch ausprobieren](https://andreasehstandlicenseofclarityloc.github.io/AndreasEhstandLicenseOfClarityLOC/meeting-review/handover/#de)** · [Local SQLite results](sqlite-results.json) · [Blank comparison sheet](observations.csv)
@@ -18,4 +20,4 @@ The browser computes the eight timing results and compares them with saved SQLit
 
 Which public field shows that a change reached the intended task in time? A useful observation includes the format and version, a link to the field, its scope and what remains unknown. The sheet is optional. Please keep private logs out of the [moderated discussion](https://www.w3.org/community/hai-teams/2026/12/15/can-your-meeting-tool-tell-a-publisher-which-text-someone-checked/#respond).
 
-This is an individual contribution. The [Community Group](https://www.w3.org/community/hai-teams/) has not adopted it. No W3C endorsement is implied. [Project terms](../../LICENSE) apply to the original material. Embedded fonts retain their own SIL Open Font License. The external sources retain their respective terms.
+This is an individual contribution. The [Community Group](https://www.w3.org/community/hai-teams/) has not adopted it. No W3C endorsement is implied. Original protected material in this folder, including the browser demo, text and results, is covered by the existing [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/) terms. The repository’s general Apache notice does not grant an additional licence for this exercise. Existing grants and statutory exceptions remain intact. You can link to the test and share your own observations in your own words. For other uses of protected material, [contact Andreas Ehstand](../../IMPRESSUM.md). Embedded fonts retain their own SIL Open Font License. The external sources retain their respective terms.
