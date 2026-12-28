@@ -64,7 +64,7 @@ Public materials on stored agent memory include [ten fictional test cases and a 
 - [Public works and creative-work catalogue](https://huggingface.co/datasets/AndreasEhstand/augmanitai-public-works)
 - [ORCID](https://orcid.org/0009-0006-3773-7796) · [LinkedIn](https://www.linkedin.com/in/andreas-ehstand/) · [Medium](https://medium.com/@augmanitai)
 
-Each source states its own version, evidence, access conditions and licence. A DOI alone does not establish peer review or effectiveness.
+Each source states its own version, evidence, access conditions and licence. For individual articles, see the [external review records](https://augmanitai.com/en/proof/#fachbegutachtung).
 
 *AI-assisted profile text · updated 9 December 2026.*
 

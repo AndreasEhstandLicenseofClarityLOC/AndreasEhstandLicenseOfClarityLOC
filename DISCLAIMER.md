@@ -35,7 +35,7 @@
 
 **§10 Keine Profilbildung.** Kein Tracking, keine Profilbildung, keine Weitergabe von Nutzungsdaten an Dritte.
 
-**§11 Unabhängige Forschung.** Keine externe Finanzierung. Kein Sponsoring. Keine Auftragsforschung. Non-peer-reviewed Working-Paper-Status.
+**§11 Unabhängige Forschung.** Keine externe Finanzierung. Kein Sponsoring. Keine Auftragsforschung. Publikationsform: Arbeitspapier.
 
 **§12 Keine Vollständigkeit.** Die Inhalte bilden einen Ausschnitt des AUGMANITAI-Lexikons ab. Es besteht kein Anspruch auf Vollständigkeit oder Repräsentativität.
 
@@ -79,7 +79,7 @@
 
 **§10 No profiling.** No tracking, profiling, or sharing of usage data with third parties.
 
-**§11 Independent research.** No external funding. No sponsorship. No commissioned research. Non-peer-reviewed working-paper status.
+**§11 Independent research.** No external funding. No sponsorship. No commissioned research. Published as a working paper.
 
 **§12 No claim of completeness.** Contents represent a subset of the AUGMANITAI lexicon. No claim of completeness or representativeness.
 
@@ -107,7 +107,7 @@ Dieser Disclaimer (§1–§20) wird durch zwei Transparenzdokumente ergänzt, di
 
 This disclaimer (§1–§20) is complemented by two transparency documents that are an integral part of the release and are to be read together with the disclaimer:
 
-- **[METHODOLOGY.md](METHODOLOGY.md)** — Methodologische Offenlegung: Quellen, Selektions- und Annotationsprozess, Single-Annotator-Limitation, Modell- und Sprach-Bias, Validierungsumfang, Zirkularitätsrisiko, aggregierte Limitationen (L1–L10). Konkretisiert §11 (non-peer-reviewed working-paper) auf der prozessualen Ebene. / *Methodological transparency: sources, selection and annotation process, single-annotator limitation, model and language bias, validation scope, circularity risk, aggregated limitations (L1–L10). Concretises §11 at the process level.*
+- **[METHODOLOGY.md](METHODOLOGY.md)** — Methodologische Offenlegung: Quellen, Selektions- und Annotationsprozess, Single-Annotator-Limitation, Modell- und Sprach-Bias, Validierungsumfang, Zirkularitätsrisiko, aggregierte Limitationen (L1–L10). Konkretisiert §11 (working paper) auf der prozessualen Ebene. / *Methodological transparency: sources, selection and annotation process, single-annotator limitation, model and language bias, validation scope, circularity risk, aggregated limitations (L1–L10). Concretises §11 at the process level.*
 
 - **[DUAL_USE_STATEMENT.md](DUAL_USE_STATEMENT.md)** — Vorhersehbare Missbrauchsvektoren (Jailbreak-Engineering, klinischer Missbrauch, HR/Credit/Insurance/Profiling, Überwachung, Desinformation, Trainingsdaten-Kontamination, reflexiver Selbst-Missbrauch), §20-Abdeckung pro Vektor, Residualrisiken, sowie die Liste der Artefakte die AUGMANITAI v1.0 bewusst NICHT veröffentlicht (Prompt-Templates, Klassifizierer-Gewichte, Severity-Scores, Interaktions-Logs). Konkretisiert §20 auf der Vorwärtsperspektive. / *Foreseeable misuse vectors, §20 coverage per vector, residual risks, and the list of artefacts AUGMANITAI v1.0 deliberately does NOT publish. Concretises §20 on the forward-looking side.*
 
@@ -147,7 +147,6 @@ Keine Aussage in einem Begleitdokument kann den Disclaimer aufweichen. Die Begle
   "license": "CC BY-NC-ND 4.0",
   "iso_informed": ["ISO 704", "ISO 1087", "ISO 30042"],
   "iso_certified": false,
-  "peer_reviewed": false,
   "author": "Andreas Ehstand",
   "orcid": "0009-0006-3773-7796",
   "doi": "10.5281/zenodo.20161494"
